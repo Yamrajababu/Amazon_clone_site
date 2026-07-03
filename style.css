@@ -5,7 +5,7 @@
     font-family: Arial, Helvetica, sans-serif;
 }
 
-* a:hover{
+a:hover{
    text-decoration: underline;
    text-decoration-color: #ffffff;
 }
@@ -56,13 +56,13 @@ body {
 }
 
 .banner::after {
+    content: "";
     position: absolute;
     left: 0;
     right: 0;
     bottom: 0;
     height: 200px;
-    background: linear-gradient(transparent,
-            white);
+    background: linear-gradient(transparent, white);
 }
 
 .products {
